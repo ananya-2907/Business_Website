@@ -40,10 +40,10 @@ const Footer1 = () => {
           <h3 className="text-xl font-bold mb-4 border-b-2 border-gray-500 inline-block">Connect with Us</h3>
           <ul className="space-y-3">
             {[
-              { name: "Facebook", icon: <FaFacebook />, link: "#" },
-              { name: "Twitter", icon: <FaTwitter />, link: "#" },
+              { name: "Facebook", icon: <FaFacebook />, link: "https://www.facebook.com/kolvinmspl/" },
+              
               { name: "LinkedIn", icon: <FaLinkedin />, link: "https://www.linkedin.com/company/kolvin-management-solutions-pvt-ltd/" },
-              { name: "Instagram", icon: <FaInstagram />, link: "#" }
+             
             ].map((social, index) => (
               <li key={index}>
                 <a href={social.link} className="flex items-center justify-center sm:justify-start space-x-2 hover:text-blue-400 transition duration-200">
