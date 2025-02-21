@@ -51,7 +51,7 @@ function Home() {
   
 
 
-    <div id='about' className="flex flex-col md:flex-row items-center justify-between mx-auto max-w-6xl gap-10 p-16 m-10 scroll-mt-10">
+    <div id='about' className="flex flex-col md:flex-row items-center justify-between mx-auto max-w-6xl gap-10 px-4 py-8 lg:py-20 m-10 scroll-mt-10">
      
 
       {/* /* Text Division */}
