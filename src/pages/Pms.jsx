@@ -47,7 +47,7 @@ return (
           </h3>
           <p className="text-lg text-gray-700 mb-4 text-justify">
             Managing payroll efficiently is crucial for every business. Our Payroll Services ensure seamless salary processing, compliance with regulations, and optimized workforce management. 
-            At Kolvin, we offer comprehensive solutions to help businesses focus on growth while we handle payroll complexities.
+             We offer comprehensive solutions to help businesses focus on growth while we handle payroll complexities.
           </p>
           <ul className="list-disc pl-4 sm:pl-4 text-lg text-gray-800 max-w-md lg:max-w-lg text-left">
   <li className="hover:text-red-600">Manpower Outsourcing Service</li>

@@ -36,7 +36,7 @@ function Home() {
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 2, ease: "easeOut" }}
     >
-      KOLVIN MANAGEMENT SOLUTIONS PRIVATE LIMITED
+      BUSINESS MANAGEMENT SOLUTIONS PRIVATE LIMITED
       <motion.div
         className="short text-lg text-center text-gray-400 mt-2"
         initial={{ opacity: 0, y: 20 }}
@@ -60,9 +60,9 @@ function Home() {
           <p className="text-gray-700 text-lg text-justify">
           We exclusively undertake Skill Development, Training and certification, placement services and related activities. 
           We have young, energetic, experienced and result oriented team with commitment to deliver quality based outcome. 
-          Skill development, being the strongest arm, Kolvin has been set up to work and promote the vocational courses and skill certification. 
+          Skill development, being the strongest arm, It has been set up to work and promote the vocational courses and skill certification. 
           The organisation brings its strength from the experienced professional empanelled as advisors and consultants. 
-          Kolvin Management Solutions Pvt. Ltd. operates with a single mission: to deliver specific services based on client need. 
+          Business Management Solutions Pvt. Ltd. operates with a single mission: to deliver specific services based on client need. 
           We exclusively undertake Manpower, Labour Contract and related activities. We have young, energetic, experienced and result oriented teams alone, in the  vein of integrated Manpower follow-upteams.
           </p>
 
